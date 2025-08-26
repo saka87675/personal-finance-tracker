@@ -1,0 +1,15 @@
+# backend/.gitignore
+
+# Environment variables
+.env
+
+# Python virtual environment
+venv/
+
+# Django files
+db.sqlite3
+staticfiles/
+
+# Python cache
+__pycache__/
+*.pyc
